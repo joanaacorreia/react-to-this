@@ -18,6 +18,9 @@ export default function Header() {
         <Link href="/tecnologias" className="hover:underline">
           Tecnologias
         </Link>
+        <Link href="/contador" className="hover:underline">
+          Contador
+        </Link>
       </nav>
     </header>
   );
