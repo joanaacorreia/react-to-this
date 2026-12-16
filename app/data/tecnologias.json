@@ -1,0 +1,86 @@
+[
+    {
+        "title": "HTML",
+        "image": "html.svg",
+        "description": "Estrutura semântica das páginas e aplicações web.",
+        "rating": 5
+    },
+    {
+        "title": "CSS",
+        "image": "css.svg",
+        "description": "Estilos visuais, layout e responsividade.",
+        "rating": 4
+    },
+    {
+        "title": "Tailwind CSS",
+        "image": "tailwindcss.svg",
+        "description": "Estilização rápida com classes utilitárias.",
+        "rating": 5
+    },
+    {
+        "title": "JavaScript",
+        "image": "javascript.svg",
+        "description": "Lógica de programação e interatividade no browser.",
+        "rating": 5
+    },
+    {
+        "title": "Typescript",
+        "image": "typescript.svg",
+        "description": "Tipagem estática sobre JavaScript para maior segurança.",
+        "rating": 4
+    },
+    {
+        "title": "JSON",
+        "image": "json.svg",
+        "description": "Formato leve para troca e armazenamento de dados estruturados.",
+        "rating": 5
+    },
+    {
+        "title": "API RESTful",
+        "image": "api.svg",
+        "description": "Comunicação cliente-servidor baseada em HTTP e recursos.",
+        "rating": 4
+    },
+    {
+        "title": "Swagger",
+        "image": "swagger.svg",
+        "description": "Documentação e teste interativo de APIs.",
+        "rating": 4
+    },
+    {
+        "title": "GitHub",
+        "image": "github.svg",
+        "description": "Hospedagem de repositórios Git e colaboração em código.",
+        "rating": 5
+    },
+    {
+        "title": "Codespaces",
+        "image": "codespaces.svg",
+        "description": "Ambiente de desenvolvimento na nuvem integrado ao GitHub.",
+        "rating": 4
+    },
+    {
+        "title": "GitHub Pages",
+        "image": "githubpages.svg",
+        "description": "Publicação de sites estáticos diretamente do GitHub.",
+        "rating": 4
+    },
+    {
+        "title": "React.js",
+        "image": "react.svg",
+        "description": "Biblioteca para construir interfaces baseadas em componentes.",
+        "rating": 5
+    },
+    {
+        "title": "Next.js",
+        "image": "nextjs.svg",
+        "description": "Framework React com rotas, renderização e otimizações.",
+        "rating": 5
+    },
+    {
+        "title": "Vercel",
+        "image": "vercel.svg",
+        "description": "Plataforma de deploy e hosting otimizada para Next.js.",
+        "rating": 5
+    }
+]
