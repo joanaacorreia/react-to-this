@@ -1,4 +1,4 @@
-import MagiaDOJSX from "@/components/MagiaDoJSX/MagiaDoJSX"
+import MagiaDOJSX from "@/components/MagiaDoJSX"
 
 export default function page() {
   return (
