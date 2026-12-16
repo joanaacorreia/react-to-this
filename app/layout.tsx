@@ -3,6 +3,7 @@ import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import FooterYear from "@/components/FooterYear";
+import Relogio from "@/components/Relogio";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -29,8 +30,12 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
           {children}
         </main>
         
-        <footer>
-          DIW - <FooterYear />
+        <footer className="flex items-center gap-3 text-sm">
+          <span>
+            DIW - <FooterYear />
+          </span>
+          <span>•</span>
+          <Relogio />
         </footer>
       </body>
     </html>
