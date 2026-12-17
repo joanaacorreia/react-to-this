@@ -24,6 +24,9 @@ export default function Header() {
         <Link href="/input" className="hover:underline">
           Input
         </Link>
+        <Link href="/produtos" className="font-semibold text-amber-300 hover:underline">
+          Produtos
+        </Link>
       </nav>
     </header>
   );
