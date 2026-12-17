@@ -1,5 +1,6 @@
 'use client';
 
+import { Suspense } from 'react';
 import Link from 'next/link';
 import { useParams } from 'next/navigation';
 import useSWR from 'swr';
@@ -16,7 +17,7 @@ async function fetcher<T>(url: string): Promise<T> {
     return res.json() as Promise<T>;
 }
 
-export default function ProdutoDetalhePage() {
+function ProdutoDetalheContent() {
     const params = useParams<{ id: string }>();
     const id = params?.id;
 
@@ -30,16 +31,7 @@ export default function ProdutoDetalhePage() {
     );
 
     return (
-        <section className="flex flex-col gap-4 text-white">
-            <div>
-                <Link
-                    href="/produtos"
-                    className="inline-block rounded-lg bg-purple-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-purple-500"
-                >
-                    ← Voltar aos produtos
-                </Link>
-            </div>
-
+        <>
             {isLoading && (
                 <p className="rounded-lg bg-purple-950/60 p-4 text-sm text-purple-200">
                     A carregar detalhes do produto...
@@ -53,6 +45,31 @@ export default function ProdutoDetalhePage() {
             )}
 
             {!isLoading && !error && product && <ProdutoDetalhe product={product} />}
+        </>
+    );
+}
+
+export default function ProdutoDetalhePage() {
+    return (
+        <section className="flex flex-col gap-4 text-white">
+            <div>
+                <Link
+                    href="/produtos"
+                    className="inline-block rounded-lg bg-purple-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-purple-500"
+                >
+                    ← Voltar aos produtos
+                </Link>
+            </div>
+
+            <Suspense
+                fallback={
+                    <p className="rounded-lg bg-purple-950/60 p-4 text-sm text-purple-200">
+                        A carregar detalhes do produto...
+                    </p>
+                }
+            >
+                <ProdutoDetalheContent />
+            </Suspense>
         </section>
     );
 }
