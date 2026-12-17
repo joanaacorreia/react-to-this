@@ -26,7 +26,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className='flex flex-col justify-start gap-4 p-20 items-center min-h-screen'>
         <Header />
         
-        <main className="bg-blue-400 p-10 rounded-2xl max-w-2xl min-h-[70vh]">
+        <main className="bg-purple-400 p-10 rounded-2xl max-w-2xl min-h-[70vh]">
           {children}
         </main>
         
